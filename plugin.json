@@ -1,0 +1,9 @@
+{
+  "name": "Prompt Enhancer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "trigger": "\\prompt",
+  "description": "A universal, open-source prompt enhancement layer.",
+  "author": "Community",
+  "homepage": "[placeholder]"
+}
